@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 168" width="320" height="168" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>A highlighted decision path through a tree</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1"><stop stop-color="#252a30"/><stop offset="1" stop-color="#101215"/></linearGradient>
+    <linearGradient id="edge" x2="0.7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#84939b"/></linearGradient>
+    <linearGradient id="lime" x2="0" y2="1"><stop stop-color="#dcff81"/><stop offset="1" stop-color="#92cc25"/></linearGradient>
+    <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#b7f459" stop-opacity=".42"/><stop offset="1" stop-color="#b7f459" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.1" fill="#b7c1cb" opacity=".22"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="318" height="166" rx="15" fill="url(#base)" stroke="#42494e" stroke-width="2"/>
+  <rect x="9" y="9" width="302" height="150" rx="9" fill="url(#grid)"/>
+  <path d="M160 32v20H91v31m69-31h69v31M91 83v22H54v29m37-29h37v29M229 83v22h-37v29m37-29h37v29" stroke="#8f9da5" stroke-width="4"/>
+  <path d="M160 32v20H91v53h37v29" stroke="#bcf34e" stroke-width="5"/>
+  <g fill="url(#edge)"><circle cx="229" cy="82" r="14"/><rect x="42" y="122" width="24" height="22" rx="5"/><rect x="180" y="122" width="24" height="22" rx="5"/><rect x="254" y="122" width="24" height="22" rx="5"/></g>
+  <g fill="url(#lime)" stroke="#e1ffa2" stroke-width="2"><circle cx="160" cy="31" r="15"/><circle cx="91" cy="82" r="14"/><rect x="115" y="121" width="26" height="24" rx="5"/></g>
+</svg>

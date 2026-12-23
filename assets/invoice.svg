@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 168" width="320" height="168" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Invoice fields passing through a scan line</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1"><stop stop-color="#252a30"/><stop offset="1" stop-color="#101215"/></linearGradient>
+    <linearGradient id="edge" x2="0.7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#84939b"/></linearGradient>
+    <linearGradient id="lime" x2="0" y2="1"><stop stop-color="#dcff81"/><stop offset="1" stop-color="#92cc25"/></linearGradient>
+    <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#b7f459" stop-opacity=".42"/><stop offset="1" stop-color="#b7f459" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.1" fill="#b7c1cb" opacity=".22"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="318" height="166" rx="15" fill="url(#base)" stroke="#42494e" stroke-width="2"/>
+  <rect x="9" y="9" width="302" height="150" rx="9" fill="url(#grid)"/>
+  <path d="M68 37h87v109H68z" fill="#414a50" stroke="#758089" stroke-width="2"/>
+  <path d="M79 22h68l23 23v90H79z" fill="url(#base)" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M147 22v23h23" stroke="#c6d1d7" stroke-width="3"/>
+  <path d="M95 44h28M95 59h55M95 75h24m15 0h16M95 91h30m9 0h16M119 116h31" stroke="url(#edge)" stroke-width="5"/>
+  <path d="M58 43h123v48H58z" fill="url(#shade)" transform="translate(0 134) scale(1 -1)"/>
+  <path d="M55 91h133l23-33h46M188 91h84M188 91l23 32h46" stroke="#a9ec43" stroke-width="3"/>
+  <path d="M58 91h125" stroke="#daff81" stroke-width="5"/>
+  <g fill="url(#lime)"><rect x="215" y="51" width="45" height="14" rx="4"/><rect x="215" y="84" width="63" height="14" rx="4"/><rect x="215" y="116" width="36" height="14" rx="4"/></g>
+</svg>

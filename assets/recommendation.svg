@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 168" width="320" height="168" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Connected movie and viewer nodes around a film frame</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1"><stop stop-color="#252a30"/><stop offset="1" stop-color="#101215"/></linearGradient>
+    <linearGradient id="edge" x2="0.7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#84939b"/></linearGradient>
+    <linearGradient id="lime" x2="0" y2="1"><stop stop-color="#dcff81"/><stop offset="1" stop-color="#92cc25"/></linearGradient>
+    <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#b7f459" stop-opacity=".42"/><stop offset="1" stop-color="#b7f459" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.1" fill="#b7c1cb" opacity=".22"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="318" height="166" rx="15" fill="url(#base)" stroke="#42494e" stroke-width="2"/>
+  <rect x="9" y="9" width="302" height="150" rx="9" fill="url(#grid)"/>
+  <path d="M45 87l35-50 58 44-63 48zM45 87l93-6M75 129l5-92M187 82l48-51 39 44-38 56zM235 31l1 100M187 82l87-7" stroke="#89969e" stroke-width="2"/>
+  <path d="M45 87l93-6 97-50M187 82l49 49" stroke="#b3f556" stroke-width="3"/>
+  <g fill="url(#edge)"><circle cx="80" cy="37" r="9"/><circle cx="75" cy="129" r="9"/><circle cx="274" cy="75" r="9"/></g>
+  <g fill="url(#lime)"><circle cx="45" cy="87" r="11"/><circle cx="235" cy="31" r="11"/><circle cx="236" cy="131" r="11"/></g>
+  <rect x="108" y="42" width="104" height="84" rx="10" stroke="url(#edge)" stroke-width="3" fill="url(#base)"/>
+  <path d="M119 52h83M119 116h83" stroke="#b7bfc4" stroke-width="5" stroke-dasharray="6 10"/>
+  <path d="M147 63l34 21-34 21z" stroke="#dfff98" stroke-width="2" fill="url(#lime)"/>
+</svg>

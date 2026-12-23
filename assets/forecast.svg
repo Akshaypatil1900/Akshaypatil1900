@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 168" width="320" height="168" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Illustrative time series with a smoothed trend and forecast interval</title>
+  <defs>
+    <linearGradient id="base" x2="1" y2="1"><stop stop-color="#252a30"/><stop offset="1" stop-color="#101215"/></linearGradient>
+    <linearGradient id="edge" x2="0.7" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#84939b"/></linearGradient>
+    <linearGradient id="lime" x2="0" y2="1"><stop stop-color="#dcff81"/><stop offset="1" stop-color="#92cc25"/></linearGradient>
+    <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#b7f459" stop-opacity=".42"/><stop offset="1" stop-color="#b7f459" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.1" fill="#b7c1cb" opacity=".22"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="318" height="166" rx="15" fill="url(#base)" stroke="#42494e" stroke-width="2"/>
+  <rect x="9" y="9" width="302" height="150" rx="9" fill="url(#grid)"/>
+  <path d="M30 42h256M30 84h256M30 126h256M82 24v118M145 24v118M208 24v118" stroke="#49525a" stroke-width="1.5"/>
+  <path d="M31 114l13-15 13 8 11-26 12 9 12-39 14 20 14-6 13 32 11-9 11 19 16-31 10 6 15-28 12 10v76H31z" fill="url(#shade)"/>
+  <path d="M31 114l13-15 13 8 11-26 12 9 12-39 14 20 14-6 13 32 11-9 11 19 16-31 10 6 15-28 12 10" stroke="#d0d8de" stroke-width="3.2"/>
+  <path d="M208 66Q244 19 288 23v83q-46-31-80-40" fill="#b5f44a" opacity=".19"/>
+  <path d="M31 119C76 114 78 56 112 74S158 119 208 66" stroke="#bdf356" stroke-width="5"/>
+  <path d="M208 66Q244 43 287 58" stroke="#bdf356" stroke-width="4" stroke-dasharray="7 8"/>
+  <circle cx="208" cy="66" r="7" fill="url(#lime)" stroke="#ecffba" stroke-width="2"/>
+</svg>
