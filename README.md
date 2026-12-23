@@ -1,31 +1,26 @@
-## Simulated contribution calendars · 2014–2026
+# Pankaj Pushp
 
-**Purple squares show simulated activity.** Green circles mark days with public contributions observed on GitHub as of December 23, 2026. The percentages combine both kinds of days. The simulated dates exist only in the experiment’s dataset and images.
+I work with Python and Java, with a focus on applied machine learning and data analysis. I use real datasets to test how well models answer practical questions.
 
-[Experiment and methodology](https://github.com/pankajp83/synthetic-contribution-calendar-2014-2026) · [Annual coverage](https://github.com/pankajp83/synthetic-contribution-calendar-2014-2026/blob/f6fc02272ad5a682f302c693bf0613df7fde7211/coverage.csv) · [Synthetic TXT dataset](https://github.com/pankajp83/synthetic-contribution-calendar-2014-2026/blob/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-events.txt)
+In my [bank marketing analysis](https://github.com/pankajp83/M-17-Comparing-Classifiers), I compared classifiers to predict whether customers would open a term deposit. In my [used-car pricing study](https://github.com/pankajp83/Module-11.1-car-price-prediction), I examined how vehicle age and manufacturer relate to resale value.
 
-![2026 simulated activity calendar. 44.93% combined coverage, 1 observed days and 163 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2026.png)
+## Technical skills
 
-![2025 simulated activity calendar. 35.07% combined coverage, 3 observed days and 125 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2025.png)
+| Area | Tools and methods |
+| --- | --- |
+| Programming | Python, Java, Git, Jupyter Notebook |
+| Data analysis | Data cleaning, exploratory analysis, feature engineering, visualization |
+| Machine learning | Logistic regression, decision trees, random forests, support vector machines, clustering |
+| Model evaluation | Cross-validation, hyperparameter tuning, precision, recall, ROC AUC |
 
-![2024 simulated activity calendar. 30.05% combined coverage, 9 observed days and 101 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2024.png)
+## Featured projects
 
-![2023 simulated activity calendar. 15.89% combined coverage, 0 observed days and 58 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2023.png)
+These five projects form a curated collection. Each repository documents the original contributors and relevant sources.
 
-![2022 simulated activity calendar. 27.12% combined coverage, 0 observed days and 99 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2022.png)
-
-![2021 simulated activity calendar. 41.92% combined coverage, 0 observed days and 153 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2021.png)
-
-![2020 simulated activity calendar. 37.98% combined coverage, 0 observed days and 139 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2020.png)
-
-![2019 simulated activity calendar. 24.11% combined coverage, 0 observed days and 88 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2019.png)
-
-![2018 simulated activity calendar. 10.14% combined coverage, 0 observed days and 37 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2018.png)
-
-![2017 simulated activity calendar. 18.08% combined coverage, 0 observed days and 66 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2017.png)
-
-![2016 simulated activity calendar. 33.06% combined coverage, 0 observed days and 121 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2016.png)
-
-![2015 simulated activity calendar. 21.92% combined coverage, 0 observed days and 80 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2015.png)
-
-![2014 simulated activity calendar. 13.92% combined coverage, 1 observed days and 26 simulated days.](https://raw.githubusercontent.com/pankajp83/synthetic-contribution-calendar-2014-2026/f6fc02272ad5a682f302c693bf0613df7fde7211/SYNTHETIC-2014.png)
+| Project | What it covers |
+| --- | --- |
+| [Diabetes prediction](https://github.com/pankajp83/Diabetes_Prediction) | Compares decision trees and random forests on diabetes screening data and examines feature importance. |
+| [Movie recommendation](https://github.com/pankajp83/Movie-Recommendation-on-IMDB-Dataset) | Explores movie similarity, genre patterns and collaborative filtering with Python and movie metadata. |
+| [Customer segmentation](https://github.com/pankajp83/Customer_Segmentation) | Groups customers by spending and payment patterns using K-means and presents the results in Streamlit. |
+| [Tesla stock analysis](https://github.com/pankajp83/Tesla_Stock_Analysis) | Examines historical prices in R using moving averages, exponential smoothing and ARIMA forecasts. |
+| [Multilingual invoice extraction](https://github.com/pankajp83/Multi-Language-Invoice-Extractor-using-Gemini-Pro-LLM-Model) | Uses Gemini and Streamlit to answer questions about uploaded invoice images. |
