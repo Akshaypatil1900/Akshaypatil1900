@@ -1,4 +1,4 @@
-<img src="assets/akshay-patil.webp" width="100%" alt="Akshay Patil — AI and Machine Learning. A neural network in cyan and coral forms a human profile." />
+<img src="assets/akshay-patil-animated.svg" width="100%" alt="Akshay Patil — AI and Machine Learning. A neural network in cyan and coral forms a human profile." />
 
 I build machine learning pipelines in **Python** and data services in **Java**. I’m interested in AI engineering roles at **NVIDIA**, especially making generative AI models faster and more efficient to serve.
 
