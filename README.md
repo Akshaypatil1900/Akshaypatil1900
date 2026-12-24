@@ -65,10 +65,5 @@ These five projects form a curated collection of work by other authors. All five
   </tr>
 </table>
 
-## Synthetic testing disclosure
 
-> **This profile is used for a GitHub contribution attribution experiment.** The test dataset covers 1,741 simulated edits on 1,256 dates from 2014 through 2026. These dates are fictional and must be excluded from assessments of work history.
->
-> GitHub combines activity in the native graph. Test commits carry a `SYNTHETIC` prefix and belong exclusively to [`synthetic-native-contribution-attribution-2014-2026`](https://github.com/Akshaypatil1900/synthetic-native-contribution-attribution-2014-2026). The experiment leaves the original project histories intact.
->
-> [Research and results](https://github.com/Akshaypatil1900/synthetic-contribution-calendar-2014-2026) · [Labeled test dates](https://github.com/Akshaypatil1900/synthetic-contribution-calendar-2014-2026/blob/main/SYNTHETIC-events.txt)
+
